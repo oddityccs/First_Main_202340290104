@@ -27,7 +27,7 @@ def lhyMergeSort(arr):
 # 合并两个有序数组-辅助函数
 # 功能：将两个升序数组合并为一个升序数组
 # 参数：left - 左侧有序数组，right - 右侧有序数组
-# 返回值：merged - 合并后的升序数组
+# 返回值：merged - 合并后的升序数组1
 def lhyMergeSort_merge(left, right):
     merged = []
     i = j = 0
